@@ -25,3 +25,8 @@ smartpark_ai/results/annotated_2026*.jpg
 
 # Word duplicate copies
 *(2).docx
+
+# Documents kept out of the public repository
+smartpark_ai/docs/
+smartpark_ai/presentation/
+smartpark_ai/COMMANDES_DEMO.md

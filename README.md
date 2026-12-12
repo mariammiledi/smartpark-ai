@@ -15,9 +15,6 @@ Projet GI2 — Mariam Miledi.
   - `configs/` : places calibrées pour chaque scène (JSON)
   - `tools/` : génération (`auto_slots.py`) et édition (`slot_picker.py`) des places
   - `data/` et `results/` : images de démonstration et sorties annotées
-  - `docs/Rapport_SmartPark_AI.docx` : rapport détaillé du projet
-  - `presentation/SmartPark_AI_Soutenance.pptx` : support de soutenance (26 slides)
-  - `COMMANDES_DEMO.md` : toutes les commandes de la démonstration
 - `parking_counter/` — baseline « comptage de pixels » conservée pour comparaison.
 
 ## Lancer la démonstration
