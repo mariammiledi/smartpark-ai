@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Model weights (downloaded automatically on first run)
+*.pt
+
+# Local caches, drafts, database
+smartpark_ai/.tmp_align/
+*.db
+*.sqlite3
+
+# Office temp lock files
+~$*
+
+# Unrelated to this project
+vibe_images/
+
+# Heavy/superseded artifacts
+smartpark_ai/presentation/figures/
+smartpark_ai/presentation/SmartPark_AI_Presentation.pptx
+smartpark_ai/results/annotated_2026*.jpg
+
+# Word duplicate copies
+*(2).docx
